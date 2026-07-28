@@ -8,3 +8,5 @@ Learning Git and GitHub step by step.
 - [ ] Branches
 - [ ] Merge
 - [ ] Pull Request
+
+## Day 1 - Git Branches
